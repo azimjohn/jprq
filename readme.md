@@ -25,7 +25,7 @@ scoop install jprq
 <p align='center'><a href="https://youtube.com/watch?v=frgVQPi-GlY">📹Video tutorial</a><br></p>
 
 1. Install the latest <a href='https://github.com/azimjohn/jprq/releases'>release</a> of JPRQ<br>
-2. Place the file where it is convenient for you<br><br>
+2. PLACE the file where it is convenient for you<br><br>
    <i>(At this point, you can use the program, but you will need to manually call the <code>.exe</code> file)</i><br>
 3. Create <b>jprq.bat</b> file so we can use the "jprq" keyword to call the <b>.exe</b> file<br>
 
